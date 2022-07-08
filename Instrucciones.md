@@ -934,3 +934,14 @@ OUT_Z_LSB | 0x06
 </html>
 Parte importante de obtener datos desde el sensor MEMS es conocer sus características y como trabajar con el código para que el sensor envié la data que estamos interesados en estudiar. Todas estas funciones que otorga el sensor MMA8452Q se encuentran en el datasheet de este , a continuación, solo se resumirá las funcionalidades que se usaron en el código para la extracción de datos.
 Desde [10], existe una tabla que enseña el mapa de direcciones de los registradores (toma relevancia esto para utilizar el protocolo de comunicación I2C), estos registradores van guardando el dato de aceleración y toma una nueva muestra dependiendo de cuando sea solicitado. En tabla 5 se presenta registradores que mantienen la data en la que estamos interesados de obtener.
+
+# Código Micro Python
+
+Sobre el código utilizado en la Raspberry Pi Pico para que se puedan guardar los datos, gran parte de la complejidad se encuentra a la hora de hacer una interfase entre el sensor y la placa, para esto se utilizó una librería[14], la cual facilita leer los registradores escribir en ellos. En Anexos A1 se presenta este código. Después sobre la conexión bus I2C, en código se muestra en anexos A2. Finalmente, para inicializar y empezar a guardar datos en un archivo CSV para posterior procesamiento de datos se encuentra en anexos A3.
+
+# Procesamiento de los datos
+
+Una vez que los datos sean enviados al computador deben ser procesados para obtener forma de onda en el dominio del tiempo y ser capaces de analizar indicadores claves que serán mencionados en análisis de vibraciones. Se piensa utilizar Excel u otro software para analizar y realizar gráficos de forma de onda en el dominio del tiempo.
+En la adquisición y experimentación de señales para el análisis de vibraciones mecánicas a través de acelerómetros, es lo ideal analizar no solo su representación en el dominio del tiempo, sino también su respuesta en el dominio de las frecuencias. Lamentablemente, por restricciones de la FFT y la adquisición de datos realizar gráficos en el dominio de las frecuencias se vuelve complejo por falta de una frecuencia más alta de muestreo, aun así, como se mencionó que el presente trabajo iba a tomar un enfoque práctico se intentará realizar y ver los resultados a modo de observar los fundamentos que este requiere.
+Una vez obtenidos los datos son guardados en un archivo CSV, posteriormente, se filtran los datos siendo categorizados para la facilitación a la hora de realizar el script en Python a través de Jupyter Notebook para realizar las formas de onda de las vibraciones medidas como la FFT de estos. En anexos A4 son presentados los códigos para la realización de lo anterior.
+
