@@ -57,13 +57,6 @@ OUT_Z_MSB | 0x05
 OUT_Z_LSB | 0x06
 
 
-
-</div>
-
-<!--EndFragment-->
-</body>
-
-</html>
 Parte importante de obtener datos desde el sensor MEMS es conocer sus características y como trabajar con el código para que el sensor envié la data que estamos interesados en estudiar. Todas estas funciones que otorga el sensor MMA8452Q se encuentran en el datasheet de este , a continuación, solo se resumirá las funcionalidades que se usaron en el código para la extracción de datos.
 Desde [10], existe una tabla que enseña el mapa de direcciones de los registradores (toma relevancia esto para utilizar el protocolo de comunicación I2C), estos registradores van guardando el dato de aceleración y toma una nueva muestra dependiendo de cuando sea solicitado. En tabla 5 se presenta registradores que mantienen la data en la que estamos interesados de obtener.
 
