@@ -21,29 +21,9 @@ ES'>Desde [10], existe una tabla que enseña el mapa de direcciones de los
 registradores (toma relevancia esto para utilizar el protocolo de comunicación
 I2C), estos registradores van guardando el dato de aceleración y toma una nueva
 muestra dependiendo de cuando sea solicitado. En tabla 5 se presenta
-registradores que mantienen la data en la que estamos interesados de obtener.<o:p></o:p></span></p>
+registradores que mantienen la data en la que estamos interesados de obtener.
 
-<p class=MsoCaption align=center style='text-align:center'><a
-name="_Toc108196951"><b><span style='font-size:12.0pt;color:windowtext;
-font-style:normal'>Tabla </span></b></a><!--[if supportFields]><span
-style='mso-bookmark:_Toc108196951'></span><span style='mso-element:field-begin'></span><span
-style='mso-bookmark:_Toc108196951'><b><span style='font-size:12.0pt;color:windowtext;
-font-style:normal'><span style='mso-spacerun:yes'> </span>SEQ Tabla \* ARABIC <span
-style='mso-element:field-separator'></span></span></b></span><![endif]--><span
-style='mso-bookmark:_Toc108196951'><b><span style='font-size:12.0pt;color:windowtext;
-font-style:normal'><span style='mso-no-proof:yes'>5</span></span></b></span><!--[if supportFields]><span
-style='mso-bookmark:_Toc108196951'></span><span style='mso-element:field-end'></span><![endif]--><span
-style='mso-bookmark:_Toc108196951'></span><span style='mso-bookmark:_Toc108196951'><b><span
-lang=ES style='font-size:12.0pt;mso-bidi-font-size:18.0pt;mso-bidi-font-family:
-"Times New Roman";color:windowtext;mso-ansi-language:ES;font-style:normal'>:
-Registradores de aceleraciones en X, Y, Z (fuente: [</span></b></span><span
-style='mso-bookmark:_Toc108196951'><span lang=ES style='font-size:12.0pt;
-mso-bidi-font-size:18.0pt;mso-bidi-font-family:"Times New Roman";color:windowtext;
-mso-ansi-language:ES;font-style:normal'>10<b>] )</b></span></span><b><span
-lang=ES style='font-size:12.0pt;mso-bidi-font-size:18.0pt;mso-bidi-font-family:
-"Times New Roman";color:windowtext;mso-ansi-language:ES;font-style:normal'><o:p></o:p></span></b></p>
 
-<div align=center>
 
 
 
